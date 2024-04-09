@@ -4,7 +4,7 @@
 **Start Date: Tuesday 9 April 2024**
 
 | Date | Plan | Status | Unfinished | Continued from Last Week |
-|------|------|--------|------------|--------------------------|
+|---------|------|--------|------------|--------------------------|
 | 10   | Recheck and suggest dataset from comments, recheck new pair of more interesting attributes from comments | Incomplete | Choose dataset and attributes | - |
 | 11   | Review Exploratory Data Analysis (EDA) | Incomplete | - | - |
 | 12-14| Start GUI development | Incomplete | - | - |
