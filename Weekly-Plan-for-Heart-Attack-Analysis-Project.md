@@ -10,7 +10,7 @@
 | 12-14| Start GUI development | Incomplete | - | - |
 | 15-20| Start input data into application (including working on user's interact part) | - | - | - |
 | 21-24| Continue from the rest, fixing bugs | - | - | - |
-| 25   | Last review | - | - | - |
+| 25   | Last recheck before send | - | - | - |
 
 ### Weekly Tasks Overview:
 - **Data Preparation and Exploration**
