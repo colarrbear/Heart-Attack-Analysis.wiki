@@ -1,4 +1,4 @@
-Welcome to the [Heart-Attack-Analysis] wiki!
+Welcome to the **Heart-Attack-Analysis** wiki!
 
 This interactive Python application empowers users to explore and gain insights from heart disease data. It uses Tkinter for a user-friendly GUI and Matplotlib for informative data visualizations.
 
