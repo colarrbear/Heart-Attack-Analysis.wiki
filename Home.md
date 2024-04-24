@@ -11,5 +11,5 @@ This interactive Python application empowers users to explore and gain insights 
 
 ***
 
-* [References/Information](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/Project-Information)
+* [References/Information](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/References-and-Data-Sources)
 
