@@ -5,7 +5,7 @@ This interactive Python application empowers users to explore and gain insights 
 ### Catalogue
 
 * [Project proposal](https://docs.google.com/document/d/1cK3Otg6wmBJlHFTzc7z4ahu424MmSIQ7ScpTdTMndsI/edit)
-* [Development Plan](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/Weekly-Plan-for-Heart-Attack-Analysis-Project) 
+* [Development Plan](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/Development-Plan-for-Heart-Attack-Analysis-Project)
 * [Design Documents and UML Diagrams](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/Design-Documents-and-UML-Diagrams)
 * [How to install](https://github.com/colarrbear/Heart-Attack-Analysis/wiki/How-to-install)
 
